@@ -1,0 +1,8 @@
+.git/
+.vscode/
+.idea/
+*.log
+*.iml
+.classpath
+.project
+.settings/
